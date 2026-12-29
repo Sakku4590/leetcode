@@ -454,6 +454,7 @@
 | [3465-find-products-with-valid-serial-numbers](https://github.com/Sakku4590/leetcode/tree/master/3465-find-products-with-valid-serial-numbers) |
 | [3475-dna-pattern-recognition](https://github.com/Sakku4590/leetcode/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/Sakku4590/leetcode/tree/master/3497-analyze-subscription-conversion) |
+| [3521-find-product-recommendation-pairs](https://github.com/Sakku4590/leetcode/tree/master/3521-find-product-recommendation-pairs) |
 | [3570-find-books-with-no-available-copies](https://github.com/Sakku4590/leetcode/tree/master/3570-find-books-with-no-available-copies) |
 | [3586-find-covid-recovery-patients](https://github.com/Sakku4590/leetcode/tree/master/3586-find-covid-recovery-patients) |
 ## Queue
