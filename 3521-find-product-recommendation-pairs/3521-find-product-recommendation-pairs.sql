@@ -1,0 +1,30 @@
+select 
+    p1.product_id as product1_id,
+    p2.product_id as product2_id,
+    l1.category as product1_category,
+    l2.category as product2_category,
+    count(distinct(p1.user_id)) as customer_count
+from ProductPurchases as p1
+
+join ProductPurchases as p2
+    on p1.user_id = p2.user_id
+    and p1.product_id < p2.product_id
+
+join ProductInfo as l1
+    on p1.product_id = l1.product_id
+
+join ProductInfo as l2
+    on p2.product_id = l2.product_id
+
+group by
+    p1.product_id,
+    p2.product_id,
+    l1.category,
+    l2.category
+
+having count(distinct(p1.user_id)) >= 3
+
+order by 
+    customer_count desc,
+    product1_id asc,
+    product2_id asc
